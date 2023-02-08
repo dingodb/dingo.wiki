@@ -1,4 +1,4 @@
-# 1. 逻辑框架结构
+# 1. Architecture about DingoDB
 
 <img width="1174" alt="image" src="https://user-images.githubusercontent.com/6895821/217449631-28ecf209-22fb-40d3-8e11-d2cb801382a2.png">
 
@@ -23,7 +23,7 @@
 
 SQL输入的瘦客户端。
 
-# 2.逻辑层次图
+# 2.Logical Component Layer about DingoDB
 
 <img width="795" alt="image" src="https://user-images.githubusercontent.com/6895821/217450702-6016d5f7-3662-42c4-92aa-1c4741b05c79.png">
 
